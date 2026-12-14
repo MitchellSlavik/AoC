@@ -93,16 +93,16 @@
     },
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "14478,11722",
         "attempts": [],
-        "time": null
+        "time": 14.6549
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "15654,19830",
         "attempts": [],
-        "time": null
+        "time": 10.6476
       }
     },
     {
